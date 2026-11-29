@@ -60,7 +60,7 @@ export function AboutDemoModal({ isOpen, onClose }: AboutDemoModalProps) {
             </p>
             <ul className="flex list-disc flex-col gap-2 pl-5">
               <li>Learn more: <a className="text-brand-btn-primary underline" href="https://marmenlind.com/projects/adwais" target="_blank" rel="noreferrer">marmenlind.com/projects/adwais</a></li>
-              <li>Source (MIT License): <a className="text-brand-btn-primary underline" href="https://github.com/sojupie/ADWAIS" target="_blank" rel="noreferrer">github.com/sojupie/ADWAIS</a></li>
+              <li>Source (MIT License): <a className="text-brand-btn-primary underline" href="https://github.com/marmenlind/ADWAIS" target="_blank" rel="noreferrer">github.com/marmenlind/ADWAIS</a></li>
               <li>Contact me: <a className="text-brand-btn-primary underline" href="mailto:olle@marmenlind.com">olle@marmenlind.com</a></li>
             </ul>
           </div>
